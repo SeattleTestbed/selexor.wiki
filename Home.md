@@ -11,6 +11,6 @@ You are now good to go!
 
 ## More Information
 
-Using rules
-Setting up a SeleXor Instance
-SeleXor's Backend
+ * [[Using rules|rules]]
+ * [[Setting up a SeleXor Instance|project-setup]]
+ * [[SeleXor's Backend|backend]]
