@@ -44,7 +44,7 @@ Additionally, SeleXor needs access to MySQL tables as well.  You need to also de
  * dbusername
  * dbpassword
 
-Optionally, you should also change the values in the [Substitutions](#Substitutions) of your configuration file.
+Optionally, you should also change the values in the [Substitutions](#substitutions) of your configuration file.
 
 ## Prepare the MySQL tables
 SeleXor stores data on MySQL tables, so we must set up the proper databases and user accounts for it.  Log onto MySQL and issue the following commands, replacing the text in brackets with the respective values.  Be sure to not use any trailing spaces in the password, as the configuration loader strips these away.
