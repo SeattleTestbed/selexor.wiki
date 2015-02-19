@@ -33,7 +33,7 @@ $ python preparetest.py /path/to/seattlelib
 Check out the latest version of SeleXor from the svn repository: https://selexor.poly.edu/svn/project/.
 
 ## Creating the Configuration File
-Next, you must create a **configuration file** for your instance of SeleXor.  You will find a file called `default.conf`. Make a copy of this file and name it whatever you want, keeping the .conf extension intact. This configuration file should be placed outside `/home/selexor/public/` folder.  For this example, we will call it `example.conf`. These values must be modified for your instance of SeleXor to work correctly. See [Customizing Selexor](#customizing-selexor-customizing) for more information on how to set these values.
+Next, you must create a **configuration file** for your instance of SeleXor.  You will find a file called `default.conf`. Make a copy of this file and name it whatever you want, keeping the .conf extension intact. This configuration file should be placed outside `/home/selexor/public/` folder.  For this example, we will call it `example.conf`. These values must be modified for your instance of SeleXor to work correctly. See [Customizing Selexor](#customizing-selexor) for more information on how to set these values.
  * http_port
  * nodestate_transition_key_fn
  * xmlrpc_url
